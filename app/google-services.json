@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "207533395213",
+    "project_id": "smart-send-46678",
+    "storage_bucket": "smart-send-46678.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:207533395213:android:6825d6dc0a68cc85d6f444",
+        "android_client_info": {
+          "package_name": "com.example.smartsend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUJ1f9goabJnG_mpbpR_ikTORFPer_0Ts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
